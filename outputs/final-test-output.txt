@@ -8,6 +8,6 @@ test_due_date_is_fourteen_days_after_borrowing (test_loans.DueDateTests.test_due
 test_leading_the_is_ignored (test_loans.ShelfCodeTests.test_leading_the_is_ignored) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.001s
+Ran 8 tests in 0.000s
 
 OK
